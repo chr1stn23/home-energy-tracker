@@ -34,4 +34,5 @@ build/
 
 docker/influxdb-data/
 docker/kafka-data/
-
+docker/keycloak/
+volume-data/

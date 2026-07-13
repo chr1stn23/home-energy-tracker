@@ -1,2 +1,3 @@
-CREATE DATABASE IF NOT EXISTS home_energy_tracker;
-USE home_energy_tracker;
+CREATE DATABASE IF NOT EXISTS user_db;
+CREATE DATABASE IF NOT EXISTS device_db;
+CREATE DATABASE IF NOT EXISTS alert_db;
